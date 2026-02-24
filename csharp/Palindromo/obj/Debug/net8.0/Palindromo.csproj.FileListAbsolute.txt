@@ -1,0 +1,14 @@
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/bin/Debug/net8.0/Palindromo
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/bin/Debug/net8.0/Palindromo.deps.json
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/bin/Debug/net8.0/Palindromo.runtimeconfig.json
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/bin/Debug/net8.0/Palindromo.dll
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/bin/Debug/net8.0/Palindromo.pdb
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/obj/Debug/net8.0/Palindromo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/obj/Debug/net8.0/Palindromo.AssemblyInfoInputs.cache
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/obj/Debug/net8.0/Palindromo.AssemblyInfo.cs
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/obj/Debug/net8.0/Palindromo.csproj.CoreCompileInputs.cache
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/obj/Debug/net8.0/Palindromo.dll
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/obj/Debug/net8.0/refint/Palindromo.dll
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/obj/Debug/net8.0/Palindromo.pdb
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/obj/Debug/net8.0/Palindromo.genruntimeconfig.cache
+/Users/andresfelipepoloortega/Projects/test-cadena/csharp/Palindromo/obj/Debug/net8.0/ref/Palindromo.dll
